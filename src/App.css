@@ -1,0 +1,95 @@
+.calculadora {
+  max-width: 360px;
+  margin: 80px auto;
+  padding: 40px 32px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.calculadora h1 {
+  margin: 0 0 32px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+}
+
+.campos {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.campo label {
+  font-size: 13px;
+  color: #888;
+  text-align: left;
+}
+
+.campo input {
+  padding: 10px 12px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  background: #fafafa;
+  color: #333;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.campo input:focus {
+  border-color: #999;
+}
+
+.botoes {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.botao-operacao {
+  width: 150px;
+  height: 50px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 10px;
+  background: #fafafa;
+  color: #333;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.botao-operacao:hover {
+  background: #f0f0f0;
+}
+
+.botao-operacao:active {
+  background: #e8e8e8;
+}
+
+.resultado {
+  padding: 14px;
+  border-radius: 8px;
+  background: #f5f5f5;
+}
+
+.resultado h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+}
+
